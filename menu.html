@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" type="image/x-icon" href="images/icon.ico">
+  <title>Menu - Village Kota's & Chips</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/logo.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      line-height: 1.6;
+      background-color: #f7f3e9;
+      color: #333;
+    }
+
+    header {
+      background-color: #fec307;
+      color: white;
+      text-align: center;
+      padding: 1rem 0;
+      position: relative;
+    }
+
+    header p {
+      margin: 0.5rem 0 0;
+      font-size: 1.2rem;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    /* Home Button */
+    .home-button {
+      position: absolute;
+      top: 50%;
+      left: 1rem;
+      transform: translateY(-50%);
+      background-color: white;
+      color: #d9534f;
+      border: 2px solid #d9534f;
+      border-radius: 50px;
+      padding: 0.5rem 1rem;
+      font-size: 1rem;
+      font-weight: bold;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.3s ease;
+    }
+
+    .home-button:hover {
+      background-color: #d9534f;
+      color: white;
+      transform: translateY(-50%) scale(1.1);
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      color: #b6fa37;
+      margin-bottom: 1rem;
+      border-bottom: 2px solid #b6fa37;
+      display: inline-block;
+      padding-bottom: 0.5rem;
+    }
+
+    .menu-item {
+      margin-bottom: 2rem;
+    }
+
+    details {
+      margin-bottom: 1rem;
+      background-color: #fff;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      padding: 1rem;
+      cursor: pointer;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    details:hover {
+      transform: scale(1.02);
+      box-shadow: 0 6px 8px rgba(197, 38, 38, 0.2);
+    }
+
+    details summary {
+      font-size: 1.2rem;
+      font-weight: bold;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    details summary mark {
+      background-color: #ffecb3;
+      color: #ce580e5f;
+      font-size: 1rem;
+      padding: 0.2rem 0.4rem;
+      border-radius: 3px;
+    }
+
+    details ul {
+      margin-top: 1rem;
+      list-style: square;
+      padding-left: 1.5rem;
+    }
+
+    ul li {
+      margin: 0.3rem 0;
+    }
+
+    .pricing-table {
+      margin-top: 1.5rem;
+      background-color: #fff;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+    }
+
+    .pricing-table h4 {
+      background-color: #f9d14e;
+      color: white;
+      margin: 0;
+      padding: 0.8rem;
+      font-size: 1.2rem;
+      text-align: center;
+    }
+
+    .pricing-table ul {
+      padding: 1rem;
+      margin: 0;
+      list-style: none;
+    }
+
+    .pricing-table ul li {
+      display: flex;
+      justify-content: space-between;
+      padding: 0.5rem 0;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .pricing-table ul li:last-child {
+      border-bottom: none;
+    }
+
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 1rem 0;
+      margin-top: 2rem;
+    }
+
+    footer p {
+      margin: 0;
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: #f8d856;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html" class="home-button">Home</a>
+    <h1>Village Kota's & Chips</h1>
+    <p>FEEL THE TASTE!</p>
+  </header>
+  <main class="container">
+    <!-- Regular Items Section -->
+    <section class="menu-item">
+      <h2 class="section-title">Regular Items</h2>
+      <details>
+        <summary>Toyota Tazz <mark>R15.00</mark></summary>
+        <ul>
+          <li>Atcha</li>
+          <li>Polony</li>
+          <li>Lettuce</li>
+          <li>Chips</li>
+        </ul>
+      </details>
+      <details>
+        <summary>Polo Vivo <mark>R25.00</mark></summary>
+        <ul>
+          <li>Atcha</li>
+          <li>Polony</li>
+          <li>Lettuce</li>
+          <li>Cheese</li>
+          <li>Cucumber</li>
+          <li>Vienna</li>
+        </ul>
+      </details>
+      <details>
+        <summary>Ford Ranger <mark>R35.00</mark></summary>
+        <ul>
+          <li>Atcha</li>
+          <li>Polony</li>
+          <li>Lettuce</li>
+          <li>Cheese</li>
+          <li>Full Russian</li>
+          <li>Roasted Top</li>
+          <li>Cucumber</li>
+        </ul>
+      </details>
+      <details>
+        <summary>BMW M8 <mark>R45.00</mark></summary>
+        <ul>
+            <li>ATCHA</li>
+            <li>POLONY</li>
+            <li>LETTUCE</li>
+            <li>CHEESE</li>
+            <li>CHICKEN BURGER</li>
+            <li>ROASTED TOP</li>
+            <li>CUCUMBER</li>
+        </ul>
+      </details>
+      <details>
+        <summary>Audi R8 <mark>R50.00</mark></summary>
+        <ul>
+            <li>ATCHA</li>
+            <li>POLONY</li>
+            <li>LETTUCE</li>
+            <li>CHEESE</li>
+            <li>FULL RUSSIAN</li>
+            <li>VIENNA</li>
+            <li>EXTRA CHIPS</li>
+            <li>ROASTED TOP</li>
+            <li>CUCUMBER</li>
+        </ul>
+      </details>
+      <details>
+        <summary>Mercedes Benz G-63<mark>R60.00</mark></summary>
+        <ul>
+            <li>ATCHA</li>
+            <li>POLONY</li>
+            <li>LETTUCE</li>
+            <li>CHEESE</li>
+            <li>FULL RUSSIAN</li>
+            <li>FULL VIENNA</li>
+            <li>CHICKEN BURGER</li>
+            <li>EXTRA CHIPS</li>
+            <li>ROASTED TOP</li>
+            <li>CUCUMBER</li>
+        </ul>
+      </details>
+      
+    </section>
+
+    <!-- Large Servings Section -->
+    <section class="menu-item">
+      <h2 class="section-title">Large Servings</h2>
+      <div class="pricing-table">
+        <h4>Large Meals</h4>
+        <ul>
+          <li><span>Maybach GLS SUV + 1 Can Drink</span><span>R90.00</span></li>
+          <li><span>WrapStar + Chips & Nuggets + Drink</span><span>R75.00</span></li>
+          <li><span>Rolls Royce Boat Tail + 1.5L Drink</span><span>R145.00</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Extras & Drinks Section -->
+    <section class="menu-item">
+      <h2 class="section-title">Extras & Drinks</h2>
+      <div class="pricing-table">
+        <h4>Extras</h4>
+        <ul>
+          <li><span>Cheese</span><span>R5.00</span></li>
+          <li><span>Polony Slice</span><span>R3.00</span></li>
+          <li><span>Egg</span><span>R5.00</span></li>
+          <li><span>Vienna</span><span>R5.00</span></li>
+          <li><span>Russian</span><span>R10.00</span></li>
+        </ul>
+      </div>
+      <div class="pricing-table">
+        <h4>Drinks</h4>
+        <ul>
+          <li><span>Cold Drink 500ml</span><span>R16.00</span></li>
+          <li><span>Cappy Juice</span><span>R18.00</span></li>
+          <li><span>Cold Drink 1.5L</span><span>R20.00</span></li>
+          <li><span>Refresh Drink 2L</span><span>R18.00</span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 Village Kota's & Chips. All Rights Reserved. | <a href="contact.html">Contact Us</a></p>
+  </footer>
+</body>
+</html>

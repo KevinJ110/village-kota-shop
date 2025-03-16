@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" type="image/x-icon" href="images/icon.ico">
+    <title>Blog - Village Kotas & Chips</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            background-color: #f7f3e9;
+            color: #333;
+        }
+
+        header {
+            background-color: #fec307;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2rem;
+        }
+
+        .home-button {
+            background-color: white;
+            color: #d9534f;
+            padding: 0.5rem 1rem;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .home-button:hover {
+            background-color: #d9534f;
+            color: white;
+        }
+
+        main {
+            padding: 2rem;
+        }
+
+        h2 {
+            text-align: center;
+            color: #d9534f;
+            margin-bottom: 2rem;
+        }
+
+        .blog-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            justify-content: center;
+        }
+
+        .blog-post {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            width: 300px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        .blog-post img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .blog-post-content {
+            padding: 1rem;
+        }
+
+        .blog-post h3 {
+            color: #d9534f;
+            margin-bottom: 0.5rem;
+        }
+
+        .blog-post p {
+            color: #555;
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+        }
+
+        .read-more {
+            text-decoration: none;
+            color: #d9534f;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        .read-more:hover {
+            color: #c12e2a;
+        }
+
+        .blog-post:hover {
+            transform: translateY(-10px);
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+
+        footer p {
+            margin: 0;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: #d9534f;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="home-button">Home</a>
+        <h1>Blog</h1>
+    </header>
+
+    <main>
+        <h2>Latest Updates from Village Kotas & Chips</h2>
+
+        <div class="blog-container">
+            <!-- Blog Post 1 -->
+            <div class="blog-post">
+                <img src="images/b1.jpg" alt="Blog 1">
+                <div class="blog-post-content">
+                    <h3>Top 5 Kotas You Must Try!</h3>
+                    <p>Discover the most delicious and popular kotas that are trending in our kitchen!</p>
+                    <a href="#" class="read-more">Read More &raquo;</a>
+                </div>
+            </div>
+
+            <!-- Blog Post 2 -->
+            <div class="blog-post">
+                <img src="images/scene.jpg" alt="Blog 2">
+                <div class="blog-post-content">
+                    <h3>Behind the Scenes: Our Chefs in Action</h3>
+                    <p>Take a peek into our kitchen and see how our amazing team creates magic.</p>
+                    <a href="#" class="read-more">Read More &raquo;</a>
+                </div>
+            </div>
+
+            <!-- Blog Post 3 -->
+            <div class="blog-post">
+                <img src="images/b5.jpg" alt="Blog 3">
+                <div class="blog-post-content">
+                    <h3>Celebrating Birthdays</h3>
+                    <p>Join us in celebrating a Happy birthday of one of our young customer!</p>
+                    <a href="#" class="read-more">Read More &raquo;</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Village Kotas & Chips. All Rights Reserved. | <a href="contact.html">Privacy Policy</a></p>
+    </footer>
+</body>
+</html>

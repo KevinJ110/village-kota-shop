@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" type="image/x-icon" href="images/icon.ico">
+    <title>Village Kotas & Chips</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <style>
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            background-image: url(images/back2.jpg);
+            background-size: cover;
+            background-repeat: no-repeat;
+           /* background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);*/
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: #fec307;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            z-index: 1000;
+            padding: 0.5rem 1rem;
+        }
+
+        .logo {
+            float: left;
+            display: flex;
+            align-items: center;
+        }
+        
+
+        .logo img {
+            height: 50px;
+            width: auto;
+        }
+
+        .logo img:hover {
+            background-color: inherit;
+            transform: scale(1.1);
+            
+        }
+
+        .navbar {
+            float: right;
+            display: flex;
+            align-items: center;
+        }
+
+        .navbar a {
+            margin: 0 1rem;
+            text-decoration: none;
+            font-size: 1.1rem;
+            color: #0ff140;
+            font-weight: bold;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        .navbar a:hover {
+            color: #19b8e8;
+            font-weight: bold;
+            cursor: pointer;
+            text-transform: capitalize, 1.1;
+        }
+
+        .navbar a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            background: #4fced9;
+            left: 0;
+            bottom: -5px;
+            transition: width 0.3s ease;
+        }
+
+        .navbar a:hover::after {
+            width: 100%;
+        }
+
+        /* Responsive Hamburger Menu */
+        #check {
+            display: none;
+        }
+
+        .icons {
+            display: none;
+        }
+
+        @media (max-width: 768px) {
+            .navbar {
+                position: fixed;
+                flex-direction: column;
+                top: 0;
+                right: -100%;
+                background: rgba(254, 195, 7, 0.95);
+                width: 80%;
+                height: 100vh;
+                justify-content: center;
+                align-items: center;
+                transition: all 0.3s ease-in-out;
+                z-index: 999;
+            }
+
+            .navbar a {
+                margin: 1.5rem 0;
+                font-size: 1.2rem;
+            }
+
+            #check:checked ~ .navbar {
+                right: 0;
+            }
+
+            .icons {
+                display: block;
+                font-size: 2rem;
+                color: #333;
+            }
+
+            #menu-icon {
+                display: block;
+            }
+
+            #close-icon {
+                display: none;
+            }
+
+            #check:checked ~ .icons #menu-icon {
+                display: none;
+            }
+
+            #check:checked ~ .icons #close-icon {
+                display: block;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            .cta-button {
+                font-size: 1rem;
+                padding: 0.7rem 1.5rem;
+            }
+        }
+
+        /* Small Phone Styles */
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            
+            .navbar {
+                width: 100%;
+            }
+            
+            .logo img {
+                height: 40px;
+            }
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: url('images/hero-bg.jpg') no-repeat center center/cover;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: bold;
+            color: antiquewhite;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+
+        .hero a {
+            padding: 0.8rem 2rem;
+            background-color: #d9534f;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+        .hero a:hover {
+            background-color: #2cc9c4;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+
+        footer p {
+            margin: 0;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: #d9534f;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+        
+    </style>
+</head>
+<body>
+    <header>
+        <a href="#" class="logo"><img src="images/icon-r.png" alt="Village Kotas Logo"></a>
+        <input type="checkbox" id="check">
+        <label for="check" class="icons">
+            <i class='bx bx-menu' id="menu-icon"></i>
+            <i class='bx bx-x' id="close-icon"></i>
+        </label>
+        <nav class="navbar">
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="blog.html">Blog</a>
+            <a href="team.html">Our Team</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <section class="hero">
+        <div>
+            <h1>Welcome to Village Kotas & Chips</h1>
+            <p>Your destination for delicious, fresh, and affordable meals.</p>
+            <a href="menu.html">View Menu</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Village Kotas & Chips. All Rights Reserved. | <a href="contact.html">Privacy Policy</a></p>
+    </footer>
+</body>
+</html>
